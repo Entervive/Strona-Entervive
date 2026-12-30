@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Blog Entervive</title>
+    <link>https://entervive.pl/blog/</link>
+    <description>Notatki Alka (Entervive) z budowania stron internetowych, aplikacji offline i projektów open source.</description>
+    <language>pl-PL</language>
+    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <atom:link href="https://entervive.pl/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>ShiftFlow — grafiki pracy offline na desktop, telefon i PWA</title>
+      <link>https://entervive.pl/blog/shiftflow.html</link>
+      <guid isPermaLink="true">https://entervive.pl/blog/shiftflow.html</guid>
+      <pubDate>Wed, 30 Dec 2026 12:00:00 +0100</pubDate>
+      <description>Poznaj Entervive/Shiftflow — otwartą aplikację desktopową, webową (PWA) i mobilną zbudowaną w Tauri 2, React 19 i Rust do układania i podglądu grafików pracy offline z eksportem PDF oraz iCalendar (.ics).</description>
+    </item>
+  </channel>
+</rss>
