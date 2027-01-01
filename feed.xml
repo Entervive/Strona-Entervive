@@ -5,8 +5,15 @@
     <link>https://entervive.pl/blog/</link>
     <description>Notatki Alka (Entervive) z budowania stron internetowych, aplikacji offline i projektów open source.</description>
     <language>pl-PL</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 10:00:00 +0100</lastBuildDate>
     <atom:link href="https://entervive.pl/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Lumaire — prywatne kino na własnym Dysku Google</title>
+      <link>https://entervive.pl/blog/lumaire.html</link>
+      <guid isPermaLink="true">https://entervive.pl/blog/lumaire.html</guid>
+      <pubDate>Fri, 01 Jan 2027 10:00:00 +0100</pubDate>
+      <description>Poznaj Lumaire (Entervive/Lumiere) — prywatne kino chmurowe, które zamienia foldery na Dysku Google w bibliotekę filmów i seriali z plakatami, transkodowaniem ffmpeg, Watch Together i aplikacjami Android/Google TV.</description>
+    </item>
     <item>
       <title>ShiftFlow — grafiki pracy offline na desktop, telefon i PWA</title>
       <link>https://entervive.pl/blog/shiftflow.html</link>
